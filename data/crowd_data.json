@@ -1,0 +1,7 @@
+{
+  "Gate A": "high",
+  "Gate B": "low",
+  "Food Stall A": "high",
+  "Food Stall B": "medium",
+  "Restroom A": "low"
+}
